@@ -89,7 +89,7 @@ function searchVietnamese(input) {
 
 function search(array, index) {
     if (index < 0 || index >= array.length) {
-    return null; 
+    return document.getElementById("result").textContent = "Not Found"; 
     }
     return array[index];
 }
